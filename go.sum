@@ -1,0 +1,6 @@
+github.com/VOID404/go-branches/serviceA v1.0.0 h1:hI9Af3v+xaCpbUXzdYBcVmcLwa2CH1UUDat2fS0rPjc=
+github.com/VOID404/go-branches/serviceA v1.0.0/go.mod h1:CAUhR0YJYwTztZ03OPgDQ65A27wVXw+n98hMyPUfY8M=
+github.com/VOID404/go-branches/serviceB v1.0.0 h1:EM6Zu4GMnVmMK+KokJBYWEla4KMcHCejmz9qwF2TKfs=
+github.com/VOID404/go-branches/serviceB v1.0.0/go.mod h1:W1tIUKWQeBCw8c3ZdQ8moRAu5WJrxFcfSWEntTvszEs=
+github.com/VOID404/go-branches/serviceC v1.0.0 h1:2h+V6A25rwQATzn39mDAxu4P9yjZ7uH0B5BKve2eydI=
+github.com/VOID404/go-branches/serviceC v1.0.0/go.mod h1:B6KaOnKRjE0OhEyfJp02zxAqZq2KOmB+5x6HgumBFrA=
